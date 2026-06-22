@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mohanprasad0512/weather-app.git/static/css/main.e6c13ad2.css",
+    "main.js": "/mohanprasad0512/weather-app.git/static/js/main.2adda770.js",
+    "static/js/453.d2ed222f.chunk.js": "/mohanprasad0512/weather-app.git/static/js/453.d2ed222f.chunk.js",
+    "index.html": "/mohanprasad0512/weather-app.git/index.html",
+    "main.e6c13ad2.css.map": "/mohanprasad0512/weather-app.git/static/css/main.e6c13ad2.css.map",
+    "main.2adda770.js.map": "/mohanprasad0512/weather-app.git/static/js/main.2adda770.js.map",
+    "453.d2ed222f.chunk.js.map": "/mohanprasad0512/weather-app.git/static/js/453.d2ed222f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.2adda770.js"
+  ]
+}
